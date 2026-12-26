@@ -15,15 +15,14 @@ To examine how agricultural performance indicators vary across seasons and explo
 Seasonal-Agriculture-Performance-Analysis/
 │
 ├── data/
-│   └── seasonal_agriculture_performance_dataset.csv   # Add dataset here
+│   └── seasonal_agriculture_performance_dataset.csv   
 │
-├── visualizations/
-│   └── Generated charts will be placed here (after setup)
+
 │
 ├── outputs/
 │   ├── season_means.csv
 │   ├── correlation_matrix.csv
-│   └── season_anova_results.csv
+│   
 │
 ├── seasonal_agriculture_analysis.py
 ├── requirements.txt
